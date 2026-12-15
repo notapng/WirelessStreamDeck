@@ -160,16 +160,16 @@ Die übrigen Paketmanager-Artefakte behalten ihre etablierte Benennung:
   Die Archive enthalten den fastframe-Marker
   `wireless-stream-deck-portable.txt`; er identifiziert nur diese portable
   Installation und ermöglicht die Selbstaktualisierung.
-- **Flatpak:** Manifest `packaging/linux/io.github.moonyxk.WirelessStreamDeck.yml`. Für den HID-Zugriff ist `--device=all` nötig.
+- **Flatpak:** Manifest `packaging/linux/io.github.notapng.WirelessStreamDeck.yml`. Für den HID-Zugriff ist `--device=all` nötig.
 - **Windows MSI:** Wird pro Benutzer installiert, registriert `.wsd` über
   WiX-`ProgId`/`Extension` und startet bei Doppelklick die bestehende
   Einzelinstanz-App. Die `INSTALLFOLDER`-Variable
   und der Marker `wireless-stream-deck-installer.txt` erlauben dem
   Updater-Helfer einen stillen, rollback-fähigen Austausch.
 - **macOS:** `Info.plist` exportiert den UTI
-  `io.github.moonyxk.WirelessStreamDeck.plugin` und das `.wsd`-Dokument. Das
+  `io.github.notapng.WirelessStreamDeck.plugin` und das `.wsd`-Dokument. Das
   Bundle enthält den LaunchAgent
-  `io.github.moonyxk.WirelessStreamDeck.autostart.plist` für versteckten
+  `io.github.notapng.WirelessStreamDeck.autostart.plist` für versteckten
   Login-Start. `NSAppleEventsUsageDescription` erklärt die ausschließlich
   auf ausdrückliche Plugin-Aktionen beschränkte PowerPoint-Automation.
 - **Code-Signierung:** macOS und Windows bleiben zurzeit unsigniert.
@@ -240,7 +240,7 @@ Lokale Launcher-Tests (`npm test --prefix npm/wireless-stream-deck` und
 **Owner-Aufgaben (#6/#11):** `WSD_PLUGIN_PUBKEY` als öffentliche
 GitHub-Variable setzen und bei Rotation mehrere Keys vorübergehend parallel
 einbetten. `WSD_PLUGIN_SIGNING_KEY` gehört ausschließlich als Secret in
-`moonyxk/wsd-plugins`; der Wert darf niemals in diesen Checkout, in Build-Logs
+`notapng/wsd-plugins`; der Wert darf niemals in diesen Checkout, in Build-Logs
 oder in eine Repository-Variable gelangen. Für einen echten Release der beiden
 npm-Launcher ist zusätzlich `NPM_TOKEN` als GitHub-Secret erforderlich. Diese
 Werte sind für Dry-Runs nicht nötig.

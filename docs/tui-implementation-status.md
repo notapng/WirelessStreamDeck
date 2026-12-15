@@ -48,7 +48,7 @@ Versionsabgleich und `git diff --check` liefen erfolgreich.
 
 ## CI-Nachweis
 - `build.yml` per `workflow_dispatch` mit `build_tui=true` auf `ca29349`:
-  Run [46522250143](https://github.com/moonyxk/WirelessStreamDeck/actions/runs/46522250143),
+  Run [46522250143](https://github.com/notapng/WirelessStreamDeck/actions/runs/46522250143),
   alle 16 Jobs erfolgreich.
 - Alle sieben TUI-Ziele gebaut, inklusive der drei musl-`cross`-Builds
   (x64, ARM64, ARMv7); je ein `wireless-stream-deck-tui-*`- und

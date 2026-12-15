@@ -186,14 +186,14 @@ wsd-plugin sign demo-0.1.0.wsd --key C:\secure\wsd-plugin-signing.key
 Private Signierschlüssel gehören außerhalb des Repositories, z. B. in einen
 Benutzer-Ordner mit Dateiberechtigungen nur für den Besitzer. Der offizielle
 Schlüssel wird ausschließlich als GitHub-Secret
-`WSD_PLUGIN_SIGNING_KEY` im Repository `moonyxk/wsd-plugins` verwendet. Die
+`WSD_PLUGIN_SIGNING_KEY` im Repository `notapng/wsd-plugins` verwendet. Die
 zugehörigen öffentlichen Schlüssel stehen in `WSD_PLUGIN_PUBKEY` bzw. in der
 lokalen `.env`; niemals den privaten Wert in diesem Repository oder als
 öffentliche Variable ablegen.
 
 ## Offizielle Galerie und Veröffentlichung
 
-`moonyxk/wsd-plugins` ist die Quelle für offizielle Paketmetadaten. Jeder
+`notapng/wsd-plugins` ist die Quelle für offizielle Paketmetadaten. Jeder
 unveränderliche Release verwendet den Tag `<id>-v<version>`, die Assets
 `<id>-<version>.wsd`, `index.json` und optional `<id>-<version>.png`. Die
 GitHub-Release-Beschreibung und `index.json` enthalten den Eintrag:
@@ -208,7 +208,7 @@ GitHub-Release-Beschreibung und `index.json` enthalten den Eintrag:
   "size": 123456,
   "sha256": "<64 Zeichen lowercase Hex>",
   "signature_key": "<Base64 Ed25519 Public Key>",
-  "download_url": "https://github.com/moonyxk/wsd-plugins/releases/download/sample-v1.0.0/sample-1.0.0.wsd",
+  "download_url": "https://github.com/notapng/wsd-plugins/releases/download/sample-v1.0.0/sample-1.0.0.wsd",
   "icon_url": null
 }
 ```

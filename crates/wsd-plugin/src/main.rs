@@ -123,7 +123,7 @@ fn new_project(id: &str, name: Option<&str>, output: Option<&Path>) -> Result<()
             )
             .replace(
                 r#"wsd-plugin-sdk = { path = "../../crates/wsd-plugin-sdk" }"#,
-                r#"wsd-plugin-sdk = { git = "https://github.com/moonyxk/WirelessStreamDeck" }"#,
+                r#"wsd-plugin-sdk = { git = "https://github.com/notapng/WirelessStreamDeck" }"#,
             ),
     )?;
     fs::write(

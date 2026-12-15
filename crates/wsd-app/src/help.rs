@@ -2,9 +2,9 @@
 
 use crate::i18n::Locale;
 
-pub const REPOSITORY_URL: &str = "https://github.com/moonyxk/WirelessStreamDeck";
+pub const REPOSITORY_URL: &str = "https://github.com/notapng/WirelessStreamDeck";
 
-const WIKI_URL: &str = "https://github.com/moonyxk/WirelessStreamDeck/wiki";
+const WIKI_URL: &str = "https://github.com/notapng/WirelessStreamDeck/wiki";
 
 /// A page of the user wiki (`docs/wiki/{de,en}`, synced to the GitHub wiki).
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -72,7 +72,7 @@ pub fn help_url(topic: HelpTopic, locale: Locale) -> String {
     format!("{WIKI_URL}/{}", topic.page(locale))
 }
 
-const NEW_ISSUE_URL: &str = "https://github.com/moonyxk/WirelessStreamDeck/issues/new";
+const NEW_ISSUE_URL: &str = "https://github.com/notapng/WirelessStreamDeck/issues/new";
 
 /// Opens the bug report issue form with version, OS and role prefilled.
 ///
@@ -119,11 +119,11 @@ mod tests {
     fn help_url_uses_the_page_for_the_app_language() {
         assert_eq!(
             help_url(HelpTopic::GettingStarted, Locale::German),
-            "https://github.com/moonyxk/WirelessStreamDeck/wiki/Erste-Schritte"
+            "https://github.com/notapng/WirelessStreamDeck/wiki/Erste-Schritte"
         );
         assert_eq!(
             help_url(HelpTopic::GettingStarted, Locale::English),
-            "https://github.com/moonyxk/WirelessStreamDeck/wiki/Getting-Started-en"
+            "https://github.com/notapng/WirelessStreamDeck/wiki/Getting-Started-en"
         );
     }
 
@@ -142,7 +142,7 @@ mod tests {
     fn bug_report_url_prefills_the_issue_form() {
         assert_eq!(
             bug_report_url("1.2.3", "windows x86_64", "Host"),
-            "https://github.com/moonyxk/WirelessStreamDeck/issues/new\
+            "https://github.com/notapng/WirelessStreamDeck/issues/new\
              ?template=bug_report.yml&version=1.2.3&os=windows%20x86_64&role=Host"
         );
     }

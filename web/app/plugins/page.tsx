@@ -93,7 +93,7 @@ export default async function PluginsPage() {
         </div>
         <a
           className="button primary"
-          href="https://github.com/moonyxk/wsd-plugins/releases"
+          href="https://github.com/notapng/wsd-plugins/releases"
         >
           Releases auf GitHub öffnen
         </a>

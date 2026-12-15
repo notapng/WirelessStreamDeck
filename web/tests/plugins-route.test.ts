@@ -99,7 +99,7 @@ function configureUpload(publicKey: Buffer): void {
   vi.stubEnv("ADMIN_SESSION_SECRET", ADMIN.sessionSecret);
   vi.stubEnv("WSD_PLUGIN_PUBKEY", publicKey.toString("base64"));
   vi.stubEnv("GITHUB_PLUGINS_TOKEN", "test-write-token");
-  vi.stubEnv("GITHUB_PLUGINS_REPO", "moonyxk/wsd-plugins");
+  vi.stubEnv("GITHUB_PLUGINS_REPO", "notapng/wsd-plugins");
 }
 
 function uploadRequest(packageBytes: Buffer, authorized = false): Request {
@@ -130,9 +130,9 @@ function mockGitHubPublish(failUpload = false): ReturnType<typeof vi.fn> {
       return Response.json({
         id: 77,
         html_url:
-          "https://github.com/moonyxk/wsd-plugins/releases/tag/sample-v1.2.3",
+          "https://github.com/notapng/wsd-plugins/releases/tag/sample-v1.2.3",
         upload_url:
-          "https://uploads.github.com/repos/moonyxk/wsd-plugins/releases/77/assets{?name,label}",
+          "https://uploads.github.com/repos/notapng/wsd-plugins/releases/77/assets{?name,label}",
         draft: true,
         tag_name: "sample-v1.2.3",
       });
@@ -154,9 +154,9 @@ function mockGitHubPublish(failUpload = false): ReturnType<typeof vi.fn> {
       return Response.json({
         id: 77,
         html_url:
-          "https://github.com/moonyxk/wsd-plugins/releases/tag/sample-v1.2.3",
+          "https://github.com/notapng/wsd-plugins/releases/tag/sample-v1.2.3",
         upload_url:
-          "https://uploads.github.com/repos/moonyxk/wsd-plugins/releases/77/assets{?name,label}",
+          "https://uploads.github.com/repos/notapng/wsd-plugins/releases/77/assets{?name,label}",
         draft: false,
         tag_name: "sample-v1.2.3",
       });

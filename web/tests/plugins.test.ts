@@ -26,7 +26,7 @@ describe("plugin catalog", () => {
       body: JSON.stringify(fixture.entry),
       published_at: "2026-12-01T12:00:00Z",
       html_url:
-        "https://github.com/moonyxk/wsd-plugins/releases/tag/sample-v1.2.3",
+        "https://github.com/notapng/wsd-plugins/releases/tag/sample-v1.2.3",
       assets: releaseAssets(fixture.entry),
     };
     const catalog = await getPluginCatalog({

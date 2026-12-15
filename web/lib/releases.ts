@@ -32,7 +32,7 @@ export async function getLatestRelease(): Promise<ReleaseInfo | null> {
   }
 
   const response = await fetch(
-    "https://api.github.com/repos/moonyxk/WirelessStreamDeck/releases/latest",
+    "https://api.github.com/repos/notapng/WirelessStreamDeck/releases/latest",
     {
       headers,
       next: { revalidate: 600 },

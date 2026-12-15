@@ -240,7 +240,7 @@ und die privaten Signing-Secrets bleiben Owner-Aufgaben.
 ## M11 – Offizielle Plugin-Galerie + Admin-Upload
 **Umsetzung**
 - Next.js-Galerie, Plugin-Details, Release-Verlauf und Admin-Upload aus dem
-  öffentlichen `moonyxk/wsd-plugins`-Index bzw. dessen Releases.
+  öffentlichen `notapng/wsd-plugins`-Index bzw. dessen Releases.
 - Strikte GitHub-Metadatenprüfung und eigenständiger Node.js-`.wsd`-Verifier
   für den auf 4 MiB begrenzten Vercel-Upload.
 - Desktop-Galerie mit SemVer-Updatehinweis, 20-MiB-Downloadgrenze und erneuter

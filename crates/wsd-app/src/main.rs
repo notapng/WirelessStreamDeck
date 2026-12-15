@@ -200,7 +200,7 @@ fn main_entry() -> Result<(), Box<dyn std::error::Error>> {
     let repaint: Arc<Mutex<Option<egui::Context>>> = Arc::new(Mutex::new(None));
     let claim_signals = signals.clone();
     let claim_repaint = Arc::clone(&repaint);
-    let instance = match Slot::new("io.github.moonyxk.WirelessStreamDeck").claim(
+    let instance = match Slot::new("io.github.notapng.WirelessStreamDeck").claim(
         &launch_request,
         move |request| {
             let signal = launch_signal(request)?;
@@ -300,7 +300,7 @@ fn main_entry() -> Result<(), Box<dyn std::error::Error>> {
         || initial_package.is_some();
     let options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
-            .with_app_id("io.github.moonyxk.WirelessStreamDeck")
+            .with_app_id("io.github.notapng.WirelessStreamDeck")
             .with_inner_size(egui::vec2(1180.0, 760.0))
             .with_min_inner_size(egui::vec2(760.0, 520.0))
             .with_visible(start_visible),

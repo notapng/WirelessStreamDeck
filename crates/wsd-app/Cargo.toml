@@ -106,9 +106,9 @@ assets = [
     ["../../LICENSE-APACHE", "usr/share/doc/wireless-stream-deck/LICENSE-APACHE", "644"],
     ["../../licenses/*", "usr/share/doc/wireless-stream-deck/licenses/", "644"],
     ["../../packaging/linux/wireless-stream-deck.desktop", "usr/share/applications/wireless-stream-deck.desktop", "644"],
-    ["../../packaging/linux/io.github.moonyxk.WirelessStreamDeck.metainfo.xml", "usr/share/metainfo/io.github.moonyxk.WirelessStreamDeck.metainfo.xml", "644"],
-    ["../../packaging/linux/io.github.moonyxk.WirelessStreamDeck.mime.xml", "usr/share/mime/packages/io.github.moonyxk.WirelessStreamDeck.xml", "644"],
-    ["../../assets/icon.svg", "usr/share/icons/hicolor/scalable/apps/io.github.moonyxk.WirelessStreamDeck.svg", "644"],
+    ["../../packaging/linux/io.github.notapng.WirelessStreamDeck.metainfo.xml", "usr/share/metainfo/io.github.notapng.WirelessStreamDeck.metainfo.xml", "644"],
+    ["../../packaging/linux/io.github.notapng.WirelessStreamDeck.mime.xml", "usr/share/mime/packages/io.github.notapng.WirelessStreamDeck.xml", "644"],
+    ["../../assets/icon.svg", "usr/share/icons/hicolor/scalable/apps/io.github.notapng.WirelessStreamDeck.svg", "644"],
     ["../../packaging/linux/70-streamdeck.rules", "lib/udev/rules.d/70-streamdeck.rules", "644"],
 ]
 
@@ -137,8 +137,8 @@ assets = [
     { source = "../../LICENSE-APACHE", dest = "/usr/share/doc/wireless-stream-deck/LICENSE-APACHE", mode = "644", doc = true },
     { source = "../../licenses/*", dest = "/usr/share/doc/wireless-stream-deck/licenses/", mode = "644", doc = true },
     { source = "../../packaging/linux/wireless-stream-deck.desktop", dest = "/usr/share/applications/wireless-stream-deck.desktop", mode = "644" },
-    { source = "../../packaging/linux/io.github.moonyxk.WirelessStreamDeck.metainfo.xml", dest = "/usr/share/metainfo/io.github.moonyxk.WirelessStreamDeck.metainfo.xml", mode = "644" },
-    { source = "../../packaging/linux/io.github.moonyxk.WirelessStreamDeck.mime.xml", dest = "/usr/share/mime/packages/io.github.moonyxk.WirelessStreamDeck.xml", mode = "644" },
-    { source = "../../assets/icon.svg", dest = "/usr/share/icons/hicolor/scalable/apps/io.github.moonyxk.WirelessStreamDeck.svg", mode = "644" },
+    { source = "../../packaging/linux/io.github.notapng.WirelessStreamDeck.metainfo.xml", dest = "/usr/share/metainfo/io.github.notapng.WirelessStreamDeck.metainfo.xml", mode = "644" },
+    { source = "../../packaging/linux/io.github.notapng.WirelessStreamDeck.mime.xml", dest = "/usr/share/mime/packages/io.github.notapng.WirelessStreamDeck.xml", mode = "644" },
+    { source = "../../assets/icon.svg", dest = "/usr/share/icons/hicolor/scalable/apps/io.github.notapng.WirelessStreamDeck.svg", mode = "644" },
     { source = "../../packaging/linux/70-streamdeck.rules", dest = "/usr/lib/udev/rules.d/70-streamdeck.rules", mode = "644" },
 ]

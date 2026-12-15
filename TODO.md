@@ -16,10 +16,10 @@ Detailpläne, Abhängigkeiten und technischen Abnahmekriterien stehen in
 
 ### Plugin-, npm- und Galerie-Releases
 - [ ] `WSD_PLUGIN_PUBKEY` als GitHub-Variable und in der lokalen `.env` setzen; für die Website auch in Vercel konfigurieren.
-- [ ] `WSD_PLUGIN_SIGNING_KEY` ausschließlich als Secret im Repository `moonyxk/wsd-plugins` hinterlegen.
-- [ ] `WSD_PLUGIN_RELEASE_TAG` und `WSD_PLUGIN_RELEASE_SHA256` als Repository-Variablen in `moonyxk/wsd-plugins` für die gepinnte Release-CLI setzen.
+- [ ] `WSD_PLUGIN_SIGNING_KEY` ausschließlich als Secret im Repository `notapng/wsd-plugins` hinterlegen.
+- [ ] `WSD_PLUGIN_RELEASE_TAG` und `WSD_PLUGIN_RELEASE_SHA256` als Repository-Variablen in `notapng/wsd-plugins` für die gepinnte Release-CLI setzen.
 - [ ] `NPM_TOKEN` als GitHub-Secret im Hauptrepository für die Releases von #3 und #6 setzen.
-- [ ] Vercel-Variable `GITHUB_PLUGINS_TOKEN` mit ausschließlich `contents:write` auf `moonyxk/wsd-plugins` konfigurieren; optional `GITHUB_PLUGINS_READ_TOKEN` für höhere Leselimits setzen.
+- [ ] Vercel-Variable `GITHUB_PLUGINS_TOKEN` mit ausschließlich `contents:write` auf `notapng/wsd-plugins` konfigurieren; optional `GITHUB_PLUGINS_READ_TOKEN` für höhere Leselimits setzen.
 - [ ] Nach Host-Bridge-, App- und CLI-Abnahme das signierte PowerPoint-Paket `powerpoint-v0.1.0` veröffentlichen und `index.json` aktualisieren.
 
 ### Copilot und optionale Integrationen

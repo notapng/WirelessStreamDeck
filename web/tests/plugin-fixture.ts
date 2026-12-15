@@ -85,7 +85,7 @@ export function pluginFixture(
     ...(options.extraEntries ?? []),
   ];
   const packageBytes = zipStore(files);
-  const repository = "moonyxk/wsd-plugins";
+  const repository = "notapng/wsd-plugins";
   const entry: PluginIndexEntry = {
     id: "sample",
     name: "Sample Plugin",
@@ -158,7 +158,7 @@ export function releaseAssets(entry: PluginIndexEntry) {
       state: "uploaded",
       size: index.length,
       digest: `sha256:${sha256(index)}`,
-      browser_download_url: `https://github.com/moonyxk/wsd-plugins/releases/download/${tag}/index.json`,
+      browser_download_url: `https://github.com/notapng/wsd-plugins/releases/download/${tag}/index.json`,
     },
   ];
 }

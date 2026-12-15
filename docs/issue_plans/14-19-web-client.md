@@ -1,6 +1,6 @@
 # Plan: Web-Client mit virtuellem Stream Deck (#19) + WebHID-Deck (#14)
 
-- Issues: [#19](https://github.com/moonyxk/WirelessStreamDeck/issues/19), [#14](https://github.com/moonyxk/WirelessStreamDeck/issues/14)
+- Issues: [#19](https://github.com/notapng/WirelessStreamDeck/issues/19), [#14](https://github.com/notapng/WirelessStreamDeck/issues/14)
 - Status: geplant (2026-11-30), Umsetzung offen
 
 ## Ziel

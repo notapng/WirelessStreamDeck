@@ -10,7 +10,7 @@ use reqwest::header::{ACCEPT, LOCATION, USER_AGENT};
 
 pub const CONFIG: fastframe_update::UpdateConfig = fastframe_update::UpdateConfig {
     macos: MacConfig {
-        bundle_ids: &["io.github.moonyxk.WirelessStreamDeck"],
+        bundle_ids: &["io.github.notapng.WirelessStreamDeck"],
         executable_names: &[],
         legacy_bundle_names: &[],
     },
@@ -18,7 +18,7 @@ pub const CONFIG: fastframe_update::UpdateConfig = fastframe_update::UpdateConfi
     mac_target: MacTarget::Arm64Only,
     appimage_name: Some("wireless-stream-deck"),
     ..fastframe_update::UpdateConfig::new(
-        "moonyxk/WirelessStreamDeck",
+        "notapng/WirelessStreamDeck",
         "Wireless Stream Deck",
         "wireless-stream-deck",
         env!("CARGO_PKG_VERSION"),

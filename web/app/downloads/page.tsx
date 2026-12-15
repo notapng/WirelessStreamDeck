@@ -30,7 +30,7 @@ export default async function DownloadsPage() {
       ) : (
         <a
           className="button primary"
-          href="https://github.com/moonyxk/WirelessStreamDeck/releases"
+          href="https://github.com/notapng/WirelessStreamDeck/releases"
         >
           Releases auf GitHub öffnen
         </a>

@@ -3,13 +3,13 @@
 <plist version="1.0">
 <dict>
     <key>Label</key>
-    <string>io.github.moonyxk.WirelessStreamDeck.autostart</string>
+    <string>io.github.notapng.WirelessStreamDeck.autostart</string>
     <key>ProgramArguments</key>
     <array>
         <string>/usr/bin/open</string>
         <string>-g</string>
         <string>-b</string>
-        <string>io.github.moonyxk.WirelessStreamDeck</string>
+        <string>io.github.notapng.WirelessStreamDeck</string>
         <string>--args</string>
         <string>--start-hidden</string>
     </array>

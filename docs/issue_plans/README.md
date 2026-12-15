@@ -45,7 +45,7 @@ offene Betreiber-/Ownerpunkte stehen hier, nicht nur in der Git-Historie.
 | #6 `.wsd` + Doppelklick | Sicheres ZIP/Ed25519-Format, `wsd-plugin`, Host-Installationsdialog, Dateizuordnungen, Release/npm; dokumentiert in [plugin-api.md](../plugin/plugin-api.md) und [build-and-release.md](../build-and-release.md). | `WSD_PLUGIN_PUBKEY`, `WSD_PLUGIN_SIGNING_KEY`, `NPM_TOKEN`; Linux/macOS-Doppelklick weiterhin reale Betreiberprüfung. |
 | #8 Tray + Autostart | Close-to-Tray, erstes Autostart-Prompt, Menü, Benachrichtigung, MSI-Autostart und Upgrade-Erhalt; dokumentiert in [architecture.md](../architecture.md). | **Dokumentierte Abweichung:** statt sichtbarer WiX-Checkbox gibt es die Property `AUTOSTART` (Default `1`, `msiexec ... AUTOSTART=0`). MSI-/Tray-Abnahme unter Windows/Linux/macOS bleibt manuell. |
 | #10 Bugs melden | Issue-Form, URL-Prefill, Hilfe-/Debug-UI, Website-Link und Copilot-Workflow; dokumentiert in [ai-workflow.md](../ai-workflow.md) und [build-and-release.md](../build-and-release.md). | `COPILOT_ASSIGN_TOKEN`, optional `COPILOT_MODEL`, Live-Test mit neuem Bug-Issue. |
-| #11 Pre-Made Plugins | WIT 0.2, Capabilities, Freigaben, Status/Options, SDK, Recovery und offizielles Repo `moonyxk/wsd-plugins`; dokumentiert in [plugin-api.md](../plugin/plugin-api.md) und [security.md](../security.md). | Signing-/Public-Key und reale signierte Veröffentlichung; Plugin-/Input-Abnahme mit echten Deck-Tasten. |
+| #11 Pre-Made Plugins | WIT 0.2, Capabilities, Freigaben, Status/Options, SDK, Recovery und offizielles Repo `notapng/wsd-plugins`; dokumentiert in [plugin-api.md](../plugin/plugin-api.md) und [security.md](../security.md). | Signing-/Public-Key und reale signierte Veröffentlichung; Plugin-/Input-Abnahme mit echten Deck-Tasten. |
 | #12 PowerPoint | Host-Bridge plus offizielles Plugin und Wiki; Windows/PowerPoint-365-Live-Workflow geprüft, siehe [PowerPoint.md](../wiki/de/PowerPoint.md). | macOS-Automation/Laufzeit sowie End-to-End über ein physisches Stream Deck bleibt Betreiberprüfung. macOS-Laser ist ausdrücklich nicht skriptbar. |
 | #13 Plugin-Galerie | Website-/Admin-/App-Galerie, sichere Upload-/Download-Prüfung und Updatehinweis; dokumentiert in [vercel.md](../vercel.md) und [plugin-api.md](../plugin/plugin-api.md). | Vercel `GITHUB_PLUGINS_TOKEN`, `WSD_PLUGIN_PUBKEY`; reale Upload-/Release-Abnahme nach konfigurierten Secrets. |
 | #17 Integrationsdaten | Vault-Migration, gespeicherte OBS-Zugangsdaten, Auto-Connect, Backoff, Vergessen; dokumentiert in [actions.md](../actions.md) und der Wiki-Seite [Integrationen](../wiki/de/Integrationen.md). | Automatischer OBS-Connect gegen eine reale OBS-Instanz manuell verifizieren. |
@@ -115,7 +115,7 @@ graph LR
 |---|---|---|
 | `NPM_TOKEN` | GitHub-Secret | #3, #6 |
 | `WSD_PLUGIN_PUBKEY` | GitHub-Variable + `.env` | #6, #11, #12, #13 |
-| `WSD_PLUGIN_SIGNING_KEY` | Secret in `moonyxk/wsd-plugins` | Offizielle Plugin-Releases |
+| `WSD_PLUGIN_SIGNING_KEY` | Secret in `notapng/wsd-plugins` | Offizielle Plugin-Releases |
 | `GITHUB_PLUGINS_TOKEN` | Vercel-Env | #13 Admin-Upload |
 | `GITHUB_PLUGINS_READ_TOKEN` | Vercel-Env, optional | höhere GitHub-Leselimits |
 | `WSD_PLUGIN_RELEASE_TAG`, `WSD_PLUGIN_RELEASE_SHA256` | GitHub-Repo-Variablen in `wsd-plugins` | gepinnte `wsd-plugin`-Release-CLI |

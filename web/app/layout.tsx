@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Wireless Stream Deck",
   description:
     "Control an Elgato Stream Deck over the internet with end-to-end encrypted pairing.",
-  metadataBase: new URL("https://github.com/moonyxk/WirelessStreamDeck"),
+  metadataBase: new URL("https://github.com/notapng/WirelessStreamDeck"),
 };
 
 export default function RootLayout({
@@ -30,14 +30,14 @@ export default function RootLayout({
           <nav aria-label="Hauptnavigation">
             <Link href="/plugins">Plugins</Link>
             <Link href="/downloads">Downloads</Link>
-            <a href="https://github.com/moonyxk/WirelessStreamDeck">GitHub</a>
+            <a href="https://github.com/notapng/WirelessStreamDeck">GitHub</a>
           </nav>
         </header>
         {children}
         <footer className="site-footer">
           <span>Open Source · MIT OR Apache-2.0</span>
           <span>Windows · Linux · macOS · Raspberry Pi</span>
-          <a href="https://github.com/moonyxk/WirelessStreamDeck/issues/new?template=bug_report.yml">
+          <a href="https://github.com/notapng/WirelessStreamDeck/issues/new?template=bug_report.yml">
             Fehler melden
           </a>
         </footer>

@@ -2,7 +2,7 @@
 
 Alle Projekt-Dokumente (außer dem Haupt-`README.md`) liegen in diesem Ordner.
 
-Hilfe für Nutzer steht im [Wiki](https://github.com/moonyxk/WirelessStreamDeck/wiki). Die Seiten liegen in
+Hilfe für Nutzer steht im [Wiki](https://github.com/notapng/WirelessStreamDeck/wiki). Die Seiten liegen in
 [`wiki/de`](./wiki/de) und [`wiki/en`](./wiki/en) und werden beim Push auf `main` per
 `.github/workflows/wiki.yml` ins GitHub-Wiki kopiert. Seitennamen: deutsch ohne Suffix, englisch mit `-en`;
 neue Seiten auch in `wiki/_Sidebar.md` und, falls die App sie verlinkt, in `HelpTopic` (`crates/wsd-app/src/help.rs`)

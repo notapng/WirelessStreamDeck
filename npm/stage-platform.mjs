@@ -54,7 +54,7 @@ const manifest = {
       : `Wireless Stream Deck TUI binary for ${os}/${cpu}`,
   repository: {
     type: "git",
-    url: "git+https://github.com/moonyxk/WirelessStreamDeck.git",
+    url: "git+https://github.com/notapng/WirelessStreamDeck.git",
   },
   license: "MIT OR Apache-2.0",
   os: [os],

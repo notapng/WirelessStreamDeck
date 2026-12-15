@@ -1,6 +1,6 @@
 # Plan: Ein Client mit mehreren Hosts (#9)
 
-- Issue: [#9](https://github.com/moonyxk/WirelessStreamDeck/issues/9)
+- Issue: [#9](https://github.com/notapng/WirelessStreamDeck/issues/9)
 - Status: geplant (2026-11-30), Umsetzung offen
 
 ## Ziel

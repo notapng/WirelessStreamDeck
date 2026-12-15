@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>io.github.moonyxk.WirelessStreamDeck</id>
+  <id>io.github.notapng.WirelessStreamDeck</id>
   <name>Wireless Stream Deck</name>
   <summary>Control an Elgato Stream Deck over the internet</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT OR Apache-2.0</project_license>
-  <developer id="io.github.moonyxk">
+  <developer id="io.github.notapng">
     <name>Wireless Stream Deck contributors</name>
   </developer>
   <launchable type="desktop-id">wireless-stream-deck.desktop</launchable>
@@ -13,7 +13,7 @@
     <p>Run the actions for a paired Stream Deck on a host computer while the physical deck
       can remain connected to another computer or a Raspberry Pi.</p>
   </description>
-  <url type="homepage">https://github.com/moonyxk/WirelessStreamDeck</url>
+  <url type="homepage">https://github.com/notapng/WirelessStreamDeck</url>
   <releases>
     <release version="0.1.0" date="2026-11-28" />
   </releases>

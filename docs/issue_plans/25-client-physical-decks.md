@@ -1,6 +1,6 @@
 # Plan: Client mit angeschlossenen Stream Decks (#25)
 
-- Issue: [#25](https://github.com/moonyxk/WirelessStreamDeck/issues/25)
+- Issue: [#25](https://github.com/notapng/WirelessStreamDeck/issues/25)
 - Status: geplant (2026-11-30), Umsetzung offen
 
 ## Ziel

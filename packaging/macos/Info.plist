@@ -9,7 +9,7 @@
   <key>CFBundleExecutable</key>
   <string>wireless-stream-deck</string>
   <key>CFBundleIdentifier</key>
-  <string>io.github.moonyxk.WirelessStreamDeck</string>
+  <string>io.github.notapng.WirelessStreamDeck</string>
   <key>CFBundleName</key>
   <string>Wireless Stream Deck</string>
   <key>CFBundlePackageType</key>
@@ -35,7 +35,7 @@
       <string>Owner</string>
       <key>LSItemContentTypes</key>
       <array>
-        <string>io.github.moonyxk.WirelessStreamDeck.plugin</string>
+        <string>io.github.notapng.WirelessStreamDeck.plugin</string>
       </array>
     </dict>
   </array>
@@ -43,7 +43,7 @@
   <array>
     <dict>
       <key>UTTypeIdentifier</key>
-      <string>io.github.moonyxk.WirelessStreamDeck.plugin</string>
+      <string>io.github.notapng.WirelessStreamDeck.plugin</string>
       <key>UTTypeDescription</key>
       <string>Wireless Stream Deck Plugin Package</string>
       <key>UTTypeConformsTo</key>

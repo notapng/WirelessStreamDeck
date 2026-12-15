@@ -2,7 +2,7 @@
 
 ## Inhalt (`web/`)
 - **Landingpage**: Was ist Wireless Stream Deck, Screenshots, Features
-- **Downloads**: Liest das neueste Release über die GitHub-API (`/repos/moonyxk/WirelessStreamDeck/releases/latest`, serverseitig gecacht, 10 min) und bietet den passenden Download zum Betriebssystem an, dazu eine Liste aller Pakete.
+- **Downloads**: Liest das neueste Release über die GitHub-API (`/repos/notapng/WirelessStreamDeck/releases/latest`, serverseitig gecacht, 10 min) und bietet den passenden Download zum Betriebssystem an, dazu eine Liste aller Pakete.
 - **Plugin-Galerie**: `/plugins`, Detailseiten unter `/plugins/<id>` sowie der
   Admin-Upload `/plugins/upload`. Index, Release-Verlauf, Icons und Download-
   URLs werden aus dem öffentlichen Plugin-Repository validiert.
@@ -54,7 +54,7 @@ App oder die Downloads-Seite serialisiert.
   GitHub-Metadaten werden nicht durch erfundene Einträge ersetzt.
 - `POST /api/plugins` liest Multipart als begrenzten Stream. Die Vercel-Grenze
   liegt bei ungefähr 4,5 MiB; deshalb ist die Plugin-Datei hier auf 4 MiB
-  begrenzt. Größere Pakete werden über die CI von `moonyxk/wsd-plugins`
+  begrenzt. Größere Pakete werden über die CI von `notapng/wsd-plugins`
   veröffentlicht. ZIP-Struktur, Pfade, Symlinks, Eintrags- und Expandierungs-
   grenzen, TOML, SHA-256 und offizielle Ed25519-Signatur werden serverseitig
   geprüft, bevor ein Draft-Release, Assets und die veröffentlichte Release-
@@ -72,7 +72,7 @@ App oder die Downloads-Seite serialisiert.
 - `web/package.json` → `version` wird von `cargo xtask sync-version` gesetzt.
 
 ## Einrichtung (Projektinhaber)
-1. Auf Vercel *New Project* → GitHub-Repo `moonyxk/WirelessStreamDeck` importieren, **Root Directory = `web`**.
+1. Auf Vercel *New Project* → GitHub-Repo `notapng/WirelessStreamDeck` importieren, **Root Directory = `web`**.
 2. Environment Variables: `SUPABASE_URL`, `SUPABASE_SECRET_KEY`
    (`SUPABASE_SERVICE_ROLE_KEY` bleibt als Altname kompatibel), optional
    `GITHUB_TOKEN` (höheres API-Limit für `/downloads`).
@@ -82,7 +82,7 @@ App oder die Downloads-Seite serialisiert.
    Public Key kommt als GitHub-Variable `WSD_ADMIN_PUBKEY` in den App-Build).
    Logins sind auf 5 Versuche/min/IP begrenzt.
    Plugin-Galerie: `GITHUB_PLUGINS_REPO` (Standard
-   `moonyxk/wsd-plugins`), optional `GITHUB_PLUGINS_READ_TOKEN` für das
+   `notapng/wsd-plugins`), optional `GITHUB_PLUGINS_READ_TOKEN` für das
    öffentliche Leselimit, sowie `WSD_PLUGIN_PUBKEY` mit dem öffentlichen
    offiziellen Ed25519-Key. Der Upload braucht zusätzlich
    `GITHUB_PLUGINS_TOKEN`: ein Fine-grained PAT mit **nur**

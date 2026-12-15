@@ -23,7 +23,7 @@ const APP_DIRS: App = App {
     ..App::new(
         "wireless-stream-deck",
         "io.github",
-        "moonyxk",
+        "notapng",
         "WirelessStreamDeck",
     )
 };
@@ -392,12 +392,12 @@ mod tests {
     #[test]
     fn bundled_macos_launch_agent_matches_fastframe_contract() {
         let packaged = include_str!(
-            "../../../packaging/macos/io.github.moonyxk.WirelessStreamDeck.autostart.plist"
+            "../../../packaging/macos/io.github.notapng.WirelessStreamDeck.autostart.plist"
         );
         assert_eq!(
             packaged.replace("\r\n", "\n"),
             fastframe_autostart::macos_agent_plist(
-                "io.github.moonyxk.WirelessStreamDeck",
+                "io.github.notapng.WirelessStreamDeck",
                 "--start-hidden"
             )
         );

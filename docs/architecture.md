@@ -137,10 +137,10 @@ gewinnen, wenn die übergeordnete Seite einen älteren Zeitpunkt trägt. Fehlend
 Einträge werden hinzugefügt; Lösch-Tombstones sind noch nicht Teil dieses Schemas.
 
 ## Konfiguration und Dateien
-- Ort: `fastframe-dirs` mit den Projektangaben `io.github` / `moonyxk` /
+- Ort: `fastframe-dirs` mit den Projektangaben `io.github` / `notapng` /
   `WirelessStreamDeck`. Der konkrete Pfad folgt den Plattform-/XDG-Regeln;
   unter Windows entspricht er etwa
-  `%APPDATA%\moonyxk\WirelessStreamDeck\config`.
+  `%APPDATA%\notapng\WirelessStreamDeck\config`.
 - `ConfigStore` speichert die Host-Konfiguration atomar als
   `<fastframe-config-dir>\config.json`. `fastframe-file` schreibt ein temporäres
   Nachbarfile, synchronisiert es und ersetzt erst dann die bestehende Datei.

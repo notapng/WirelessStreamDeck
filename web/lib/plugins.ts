@@ -6,7 +6,7 @@ import { PluginPublicKeyError, trustedPluginPublicKeys } from "./plugin-keys";
 export const PLUGIN_INDEX_REVALIDATE_SECONDS = 10 * 60;
 export const MAX_PLUGIN_ARCHIVE_BYTES = 20 * 1024 * 1024;
 
-const DEFAULT_REPOSITORY = "moonyxk/wsd-plugins";
+const DEFAULT_REPOSITORY = "notapng/wsd-plugins";
 const MAX_INDEX_BYTES = 1024 * 1024;
 const MAX_GITHUB_PAGES = 5;
 const GITHUB_PAGE_SIZE = 100;

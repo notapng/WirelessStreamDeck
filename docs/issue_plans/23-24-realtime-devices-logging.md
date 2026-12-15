@@ -1,7 +1,7 @@
 # Plan: Live-Gerateliste und besseres Logging (#23, #24)
 
-- Issue: [#23](https://github.com/moonyxk/WirelessStreamDeck/issues/23)
-- Issue: [#24](https://github.com/moonyxk/WirelessStreamDeck/issues/24)
+- Issue: [#23](https://github.com/notapng/WirelessStreamDeck/issues/23)
+- Issue: [#24](https://github.com/notapng/WirelessStreamDeck/issues/24)
 - Status: geplant (2026-11-30), Umsetzung offen
 
 ## Ziel

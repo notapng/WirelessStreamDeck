@@ -1,6 +1,6 @@
 # Plan: Fix/Change (#16)
 
-- Issue: [#16](https://github.com/moonyxk/WirelessStreamDeck/issues/16) – Sammel-Issue
+- Issue: [#16](https://github.com/notapng/WirelessStreamDeck/issues/16) – Sammel-Issue
 - Status: teilweise erledigt (2026-12-02); #17/#18 geschlossen, #20/#25
   verhindern weiterhin den Abschluss
 

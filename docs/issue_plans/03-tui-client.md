@@ -1,6 +1,6 @@
 # Plan: Headless/Command-Line-Client für jede Distro (#3)
 
-- Issue: [#3](https://github.com/moonyxk/WirelessStreamDeck/issues/3)
+- Issue: [#3](https://github.com/notapng/WirelessStreamDeck/issues/3)
 - Status: umgesetzt (2026-11-30), manuelle Zwei-Geräte-Abnahme ausstehend
 
 ## Ziel

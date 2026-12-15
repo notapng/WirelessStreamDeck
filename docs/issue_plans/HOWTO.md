@@ -25,7 +25,7 @@ Gilt für jede Person und jede KI. Pläne liegen in `docs/issue_plans/`, sind de
 ```markdown
 # Plan: <Titel auf Deutsch> (#<nr>)
 
-- Issue: [#<nr>](https://github.com/moonyxk/WirelessStreamDeck/issues/<nr>)   (+ „Sub-Issue von …“ / „Sammel-Issue“)
+- Issue: [#<nr>](https://github.com/notapng/WirelessStreamDeck/issues/<nr>)   (+ „Sub-Issue von …“ / „Sammel-Issue“)
 - Status: geplant (JJJJ-MM-TT), Umsetzung offen
 
 ## Ziel

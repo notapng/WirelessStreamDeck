@@ -27,7 +27,7 @@ app_directory="$staging_directory/Wireless Stream Deck.app"
 mkdir -p "$app_directory/Contents/MacOS" "$app_directory/Contents/Resources" "$app_directory/Contents/Library/LaunchAgents"
 cp "$binary" "$app_directory/Contents/MacOS/wireless-stream-deck"
 cp "$repository_root/packaging/macos/Info.plist" "$app_directory/Contents/Info.plist"
-cp "$repository_root/packaging/macos/io.github.moonyxk.WirelessStreamDeck.autostart.plist" "$app_directory/Contents/Library/LaunchAgents/"
+cp "$repository_root/packaging/macos/io.github.notapng.WirelessStreamDeck.autostart.plist" "$app_directory/Contents/Library/LaunchAgents/"
 cp -R "$repository_root/licenses" "$app_directory/Contents/Resources/licenses"
 chmod 755 "$app_directory/Contents/MacOS/wireless-stream-deck"
 

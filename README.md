@@ -5,7 +5,7 @@ Steuere ein Elgato Stream Deck über das Internet: Das Deck hängt an einem Ger�
 Geschrieben in Rust mit [egui](https://www.egui.rs/), [ratatui](https://ratatui.rs/) und [fastframe](https://fastframe.dev/), läuft auf Windows, Linux, macOS und dem Raspberry Pi.
 
 📚 Die Dokumentation liegt in [`docs/`](./docs/README.md). Plan: [docs/plan.md](./docs/plan.md), Meilensteine: [docs/milestones.md](./docs/milestones.md).
-Hilfe für Nutzer: das [Wiki](https://github.com/moonyxk/WirelessStreamDeck/wiki) (Quelle: [`docs/wiki/`](./docs/wiki/)).
+Hilfe für Nutzer: das [Wiki](https://github.com/notapng/WirelessStreamDeck/wiki) (Quelle: [`docs/wiki/`](./docs/wiki/)).
 
 ## Terminal-Client
 
@@ -43,7 +43,7 @@ Format, Schlüsselablage und Sandbox-Grenzen stehen in
 ## Fehler melden
 
 In der App unten in der Seitenleiste **Hilfe → Fehler melden** wählen (oder auf der
-Website im Footer). Das öffnet das [Bug-Formular](https://github.com/moonyxk/WirelessStreamDeck/issues/new?template=bug_report.yml)
+Website im Footer). Das öffnet das [Bug-Formular](https://github.com/notapng/WirelessStreamDeck/issues/new?template=bug_report.yml)
 mit Version, Betriebssystem und Rolle. Bug-Issues von Collaborators übernimmt
 automatisch der Copilot Coding Agent (siehe [docs/ai-workflow.md](./docs/ai-workflow.md)).
 

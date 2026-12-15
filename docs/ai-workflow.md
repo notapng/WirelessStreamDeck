@@ -3,7 +3,7 @@
 Diese Regeln gelten für jede Person und jede KI, die an diesem Projekt arbeitet.
 
 ## Repository
-- Einziger Projektordner: `C:\.vscode\REPOS\WirelessStreamDeck`, Remote: https://github.com/moonyxk/WirelessStreamDeck
+- Einziger Projektordner: `C:\.vscode\REPOS\WirelessStreamDeck`, Remote: https://github.com/notapng/WirelessStreamDeck
 - Es wird nur auf **`main`** gearbeitet, direkt committen (keine Feature-Branches/PRs).
 
 ## Commits

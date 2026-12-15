@@ -84,12 +84,12 @@ case "$format" in
         mkdir -p "$app_dir/usr/bin" "$app_dir/usr/share/applications" "$app_dir/usr/share/icons/hicolor/scalable/apps" "$app_dir/usr/share/mime/packages"
         cp "$binary" "$app_dir/usr/bin/wireless-stream-deck"
         cp "$repository_root/packaging/linux/wireless-stream-deck.desktop" "$app_dir/usr/share/applications/"
-        cp "$repository_root/packaging/linux/io.github.moonyxk.WirelessStreamDeck.mime.xml" "$app_dir/usr/share/mime/packages/"
-        cp "$repository_root/assets/icon.svg" "$app_dir/usr/share/icons/hicolor/scalable/apps/io.github.moonyxk.WirelessStreamDeck.svg"
+        cp "$repository_root/packaging/linux/io.github.notapng.WirelessStreamDeck.mime.xml" "$app_dir/usr/share/mime/packages/"
+        cp "$repository_root/assets/icon.svg" "$app_dir/usr/share/icons/hicolor/scalable/apps/io.github.notapng.WirelessStreamDeck.svg"
         cp -R "$repository_root/licenses" "$app_dir/usr/share/licenses"
-        cp "$repository_root/assets/icon.svg" "$app_dir/io.github.moonyxk.WirelessStreamDeck.svg"
+        cp "$repository_root/assets/icon.svg" "$app_dir/io.github.notapng.WirelessStreamDeck.svg"
         cp "$app_dir/usr/share/applications/wireless-stream-deck.desktop" "$app_dir/"
-        ln -s usr/share/icons/hicolor/scalable/apps/io.github.moonyxk.WirelessStreamDeck.svg "$app_dir/.DirIcon"
+        ln -s usr/share/icons/hicolor/scalable/apps/io.github.notapng.WirelessStreamDeck.svg "$app_dir/.DirIcon"
         cat > "$app_dir/AppRun" <<'APP_RUN'
 #!/bin/sh
 HERE="$(dirname "$(readlink -f "$0")")"
@@ -117,9 +117,9 @@ APP_RUN
             --install-deps-from=flathub \
             --repo="$repository" \
             "$build_directory" \
-            "$repository_root/packaging/linux/io.github.moonyxk.WirelessStreamDeck.yml"
+            "$repository_root/packaging/linux/io.github.notapng.WirelessStreamDeck.yml"
         output="$output_directory/wireless-stream-deck-${version}-linux-${package_arch}.flatpak"
-        flatpak build-bundle "$repository" "$output" io.github.moonyxk.WirelessStreamDeck
+        flatpak build-bundle "$repository" "$output" io.github.notapng.WirelessStreamDeck
         rm -rf "$build_directory" "$repository" "$source_directory"
         ;;
     tar-gz)

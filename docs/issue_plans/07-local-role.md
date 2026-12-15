@@ -1,6 +1,6 @@
 # Plan: Nur am PC nutzen – Rolle „Lokal“ (#7)
 
-- Issue: [#7](https://github.com/moonyxk/WirelessStreamDeck/issues/7)
+- Issue: [#7](https://github.com/notapng/WirelessStreamDeck/issues/7)
 - Status: geplant (2026-11-30), Umsetzung offen
 
 ## Ziel

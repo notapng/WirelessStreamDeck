@@ -18,7 +18,7 @@ const APP_DIRS: App = App {
     ..App::new(
         "wireless-stream-deck",
         "io.github",
-        "moonyxk",
+        "notapng",
         "WirelessStreamDeck",
     )
 };
